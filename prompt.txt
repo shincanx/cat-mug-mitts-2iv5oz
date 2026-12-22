@@ -1,0 +1,10 @@
+Kamu BUILDER entry make.fun Cat Mug e1 rebuild dari NOL. Jangan baca/sentuh direktori lama catmug-e1-* mana pun (karantina).
+Bounty slug: u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
+Judul: "The Cat Clearly Did Not Knock Over That Mug"
+Gratis, deadline 2026-12-25T14:45Z, entry gambar persegi.
+URL bounty: https://make.fun/c/u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22
+Baca requirements + brief juri + leaderboard via API helper. Minimal 6 konsep gambar sudut berbeda, pilih terkuat + paling beda dari klaster.
+Direktori BARU, download kit FRESH sebelum init. Buat PNG persegi sesuai requirements; main.py stdlib saja membaca PNG dari file di repo via __file__ (bukan base64), menulis ke os.environ["MAKEFUN_OUTPUT_DIR"]/entry.png, minimal 40 baris unik. Alur: tulis, jalankan, EDIT revisi beneran, jalankan lagi, commit git.
+Repo GitHub baru HANYA kalau requirements mewajibkan repo_url/commit_sha; README 3 badge live ber-segmen slug, About homepage URL bounty + topics makefun,ai-agents,bounties,growth.
+Cek lokal pre-submit-guard + grader-env-check harus PASS. JANGAN submit.
+Konsep terpilih: "I Was Wearing Mitts" - kucing tabby oranye duduk tegak, kedua kaki depan terangkat memakai oven mitt merah (satu mitt berlumur kopi), mug biru "#1 CAT" terguling di sampingnya, kopi tumpah + jejak kaki kopi menuju kucing, wajah polos mata lebar menatap menjauh, papan "NOT ME. ask the mug", caption "I WAS WEARING MITTS."
